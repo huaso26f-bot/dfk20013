@@ -2,7 +2,7 @@
 
 - Nama: Tan Sze Khai
 - No. pendaftaran: 10DIT26F1088
-- Tema: Info JTMK (Jabatan Teknologi Maklumat & Komunikasi, Politeknik Balik Pulau)
+- Tema: Info JTMK (Jabatan Teknologi Maklumat & Komunikasi, Politeknik Seberang Perai)
 
 ## Halaman
 
